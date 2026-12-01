@@ -1,10 +1,10 @@
 {
-  "retrieved_at_utc": "2026-11-27T23:58:34.792774+00:00",
-  "master_as_of": "2026-11-27",
+  "retrieved_at_utc": "2026-12-01T06:21:24.923074+00:00",
+  "master_as_of": "2026-12-01",
   "sources": {
     "NSE": {
       "status": "OK",
-      "rows": 2636,
+      "rows": 2640,
       "source": "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"
     },
     "BSE": {
@@ -17,8 +17,8 @@
     "NSE",
     "BSE"
   ],
-  "rows": 7770,
-  "unique_isins": 5262,
+  "rows": 7774,
+  "unique_isins": 5265,
   "coverage": "COMBINED_NSE_BSE",
   "coverage_note": "Exchange-provided equity security master, not a promise of every historical/delisted instrument. Suspended listings remain listed only if the exchange includes them in its source."
 }
