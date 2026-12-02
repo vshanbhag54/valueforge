@@ -1,22 +1,22 @@
 {
-  "run_at_utc": "2026-12-01T06:06:54.958429+00:00",
+  "run_at_utc": "2026-12-02T13:16:38.976323+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 1221,
-    "bse_integrated": 0,
-    "usable_xbrl": 455,
+    "nse": 541,
+    "bse_integrated": 6,
+    "usable_xbrl": 177,
     "new_queue_records": 2
   },
   "discovery_errors": {},
-  "queue_total": 31019,
-  "pending_before_batch": 31019,
+  "queue_total": 31021,
+  "pending_before_batch": 31021,
   "batch_selected": 500,
   "downloaded": 500,
-  "parsed": 499,
-  "parse_failed": 1,
+  "parsed": 498,
+  "parse_failed": 2,
   "fetch_failed": 0,
   "fetch_stats": {
     "total": 500,
@@ -27,6 +27,7 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "HEADSUP|217400",
     "SETCO|216991",
     "FILATFASH|216963",
     "KSERASERA|216760",
@@ -525,9 +526,8 @@
     "GREENPOWER|212354",
     "WIPL|212350",
     "ICDSLTD|212343",
-    "INSPIRISYS|212335",
-    "TALBROAUTO|212312"
+    "INSPIRISYS|212335"
   ],
-  "pending_after_batch": 29381,
+  "pending_after_batch": 29382,
   "state": "COMPLETED_WITH_ERRORS"
 }
