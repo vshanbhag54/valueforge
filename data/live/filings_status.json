@@ -1,20 +1,18 @@
 {
-  "run_at_utc": "2026-12-03T17:29:49.941027+00:00",
+  "run_at_utc": "2026-12-04T22:47:17.097487+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 0,
-    "bse_integrated": 5,
-    "usable_xbrl": 0,
-    "new_queue_records": 0
+    "nse": 6345,
+    "bse_integrated": 0,
+    "usable_xbrl": 1836,
+    "new_queue_records": 324
   },
-  "discovery_errors": {
-    "nse": "DiscoveryError: legacy discovery returned HTTP 403 for https://www.nseindia.com/api/corporates-financial-results?index=equities&period=Quarterly&from_date=19-10-2026&to_date=03-12-2026"
-  },
-  "queue_total": 31021,
-  "pending_before_batch": 31021,
+  "discovery_errors": {},
+  "queue_total": 31345,
+  "pending_before_batch": 31345,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 498,
@@ -29,6 +27,11 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "JKSHAH|217565",
+    "ASMS|217527",
+    "ASMS|217525",
+    "GICL|217522",
+    "PROSTARM|217468",
     "HEADSUP|217400",
     "SETCO|216991",
     "FILATFASH|216963",
@@ -523,13 +526,8 @@
     "GLOTTIS|212393",
     "SOMATEX|212378",
     "MIDHANI|212379",
-    "DCXINDIA|212369",
-    "AVTNPL|212361",
-    "GREENPOWER|212354",
-    "WIPL|212350",
-    "ICDSLTD|212343",
-    "INSPIRISYS|212335"
+    "DCXINDIA|212369"
   ],
-  "pending_after_batch": 29382,
+  "pending_after_batch": 29701,
   "state": "COMPLETED_WITH_ERRORS"
 }
