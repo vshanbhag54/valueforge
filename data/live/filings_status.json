@@ -1,22 +1,22 @@
 {
-  "run_at_utc": "2026-12-04T22:47:17.097487+00:00",
+  "run_at_utc": "2026-12-08T04:38:54.620354+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 6345,
-    "bse_integrated": 0,
-    "usable_xbrl": 1836,
-    "new_queue_records": 324
+    "nse": 2641,
+    "bse_integrated": 3,
+    "usable_xbrl": 1021,
+    "new_queue_records": 6
   },
   "discovery_errors": {},
-  "queue_total": 31345,
-  "pending_before_batch": 31345,
+  "queue_total": 31351,
+  "pending_before_batch": 31351,
   "batch_selected": 500,
   "downloaded": 500,
-  "parsed": 498,
-  "parse_failed": 2,
+  "parsed": 499,
+  "parse_failed": 1,
   "fetch_failed": 0,
   "fetch_stats": {
     "total": 500,
@@ -27,6 +27,12 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "LANDMARK|217947",
+    "KELLTONTEC|217938",
+    "MOIL|217931",
+    "MMFL|217915",
+    "PATANJALI|217911",
+    "CHENNPETRO|217772",
     "JKSHAH|217565",
     "ASMS|217527",
     "ASMS|217525",
@@ -520,13 +526,7 @@
     "CUPID|212438",
     "BASML|212427",
     "PIONEEREMB|212422",
-    "POWERMECH|212419",
-    "BALPHARMA|212417",
-    "EDELALTS|212397",
-    "GLOTTIS|212393",
-    "SOMATEX|212378",
-    "MIDHANI|212379",
-    "DCXINDIA|212369"
+    "POWERMECH|212419"
   ],
   "pending_after_batch": 29701,
   "state": "COMPLETED_WITH_ERRORS"
