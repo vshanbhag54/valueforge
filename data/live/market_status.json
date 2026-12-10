@@ -3,12 +3,12 @@
   "dataset_id": "tejhq/indian-markets",
   "data_type": "end_of_day_bhavcopy",
   "intraday": false,
-  "retrieved_at_utc": "2026-12-09T01:42:47.528824+00:00",
+  "retrieved_at_utc": "2026-12-10T06:11:39.118451+00:00",
   "exchange_dates": {
-    "NSE": "2026-12-08",
-    "BSE": "2026-12-08"
+    "NSE": "2026-12-09",
+    "BSE": "2026-12-09"
   },
-  "rows": 5727,
+  "rows": 5731,
   "source_files": [
     "nse/year=2026/nse_2026.parquet",
     "bse/year=2026/bse_2026.parquet"
