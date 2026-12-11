@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-10T05:57:23.922765+00:00",
+  "run_at_utc": "2026-12-11T07:48:33.662481+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 1601,
-    "bse_integrated": 1,
-    "usable_xbrl": 584,
-    "new_queue_records": 14
+    "nse": 81,
+    "bse_integrated": 4,
+    "usable_xbrl": 35,
+    "new_queue_records": 10
   },
   "discovery_errors": {},
-  "queue_total": 31390,
-  "pending_before_batch": 31390,
+  "queue_total": 31400,
+  "pending_before_batch": 31400,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 498,
@@ -27,6 +27,13 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "SHAILY|218427",
+    "OMNI|218420",
+    "DHRUV|218419",
+    "VEEFIN|218385",
+    "KRISHIVAL|218383",
+    "COALINDIA|218382",
+    "CORDELIA|218376",
     "TRU|218339",
     "INFOBEAN|218330",
     "DEEPAKFERT|218327",
@@ -519,15 +526,8 @@
     "RCF|212857",
     "DBL|212853",
     "ALPHAGEO|212847",
-    "BLKASHYAP|212841",
-    "NOIDATOLL|212836",
-    "TDPOWERSYS|212834",
-    "GANGESSECU|212828",
-    "NCLIND|212817",
-    "MANINDS|212801",
-    "WEL|212792",
-    "VHLTD|212777"
+    "BLKASHYAP|212841"
   ],
-  "pending_after_batch": 29702,
+  "pending_after_batch": 29705,
   "state": "COMPLETED_WITH_ERRORS"
 }
