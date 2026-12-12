@@ -1,16 +1,18 @@
 {
-  "run_at_utc": "2026-12-11T07:48:33.662481+00:00",
+  "run_at_utc": "2026-12-12T07:50:50.869229+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 81,
-    "bse_integrated": 4,
-    "usable_xbrl": 35,
-    "new_queue_records": 10
+    "nse": 0,
+    "bse_integrated": 0,
+    "usable_xbrl": 0,
+    "new_queue_records": 0
   },
-  "discovery_errors": {},
+  "discovery_errors": {
+    "nse": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
   "queue_total": 31400,
   "pending_before_batch": 31400,
   "batch_selected": 500,
