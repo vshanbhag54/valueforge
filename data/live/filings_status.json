@@ -1,20 +1,18 @@
 {
-  "run_at_utc": "2026-12-12T07:50:50.869229+00:00",
+  "run_at_utc": "2026-12-15T12:13:41.633629+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 0,
+    "nse": 1081,
     "bse_integrated": 0,
-    "usable_xbrl": 0,
-    "new_queue_records": 0
+    "usable_xbrl": 402,
+    "new_queue_records": 7
   },
-  "discovery_errors": {
-    "nse": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  },
-  "queue_total": 31400,
-  "pending_before_batch": 31400,
+  "discovery_errors": {},
+  "queue_total": 31407,
+  "pending_before_batch": 31407,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 498,
@@ -29,6 +27,11 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "SSWL|218876",
+    "GUJAPOLLO|218859",
+    "IL&FSENGG|218750",
+    "HALDER|218726",
+    "ABCIND|218578",
     "SHAILY|218427",
     "OMNI|218420",
     "DHRUV|218419",
@@ -523,13 +526,8 @@
     "DHUNINV|212890",
     "WEIZMANIND|212878",
     "PRAENG|212877",
-    "OIL|212875",
-    "RELIABLE|212859",
-    "RCF|212857",
-    "DBL|212853",
-    "ALPHAGEO|212847",
-    "BLKASHYAP|212841"
+    "OIL|212875"
   ],
-  "pending_after_batch": 29705,
+  "pending_after_batch": 29707,
   "state": "COMPLETED_WITH_ERRORS"
 }
