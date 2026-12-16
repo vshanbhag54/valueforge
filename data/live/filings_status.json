@@ -1,22 +1,22 @@
 {
-  "run_at_utc": "2026-12-16T07:28:47.625910+00:00",
+  "run_at_utc": "2026-12-16T22:46:37.474831+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 181,
-    "bse_integrated": 1,
-    "usable_xbrl": 72,
-    "new_queue_records": 2
+    "nse": 601,
+    "bse_integrated": 0,
+    "usable_xbrl": 205,
+    "new_queue_records": 3
   },
   "discovery_errors": {},
-  "queue_total": 31409,
-  "pending_before_batch": 31409,
+  "queue_total": 31412,
+  "pending_before_batch": 31412,
   "batch_selected": 500,
   "downloaded": 500,
-  "parsed": 498,
-  "parse_failed": 2,
+  "parsed": 499,
+  "parse_failed": 1,
   "fetch_failed": 0,
   "fetch_stats": {
     "total": 500,
@@ -27,6 +27,9 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "CLEAN|219149",
+    "REPL|219142",
+    "GNA|219100",
     "EASEMYTRIP|219072",
     "KRISHNADEF|219070",
     "SSWL|218876",
@@ -523,10 +526,7 @@
     "PREMEXPLN|212914",
     "NSIL|212909",
     "NSIL|212905",
-    "ASTRAMICRO|212897",
-    "FIEMIND|212893",
-    "DHUNINV|212890",
-    "WEIZMANIND|212878"
+    "ASTRAMICRO|212897"
   ],
   "pending_after_batch": 29707,
   "state": "COMPLETED_WITH_ERRORS"
