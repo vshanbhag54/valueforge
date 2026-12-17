@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-16T22:46:37.474831+00:00",
+  "run_at_utc": "2026-12-17T19:58:10.826545+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 601,
+    "nse": 1061,
     "bse_integrated": 0,
-    "usable_xbrl": 205,
+    "usable_xbrl": 398,
     "new_queue_records": 3
   },
   "discovery_errors": {},
-  "queue_total": 31412,
-  "pending_before_batch": 31412,
+  "queue_total": 31415,
+  "pending_before_batch": 31415,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 499,
@@ -27,6 +27,9 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "AHLUCONT|219320",
+    "SHYAMMETL|219286",
+    "PRIMO|219274",
     "CLEAN|219149",
     "REPL|219142",
     "GNA|219100",
@@ -523,10 +526,7 @@
     "JMA|212937",
     "VISACHROME|212919",
     "IRCTC|212915",
-    "PREMEXPLN|212914",
-    "NSIL|212909",
-    "NSIL|212905",
-    "ASTRAMICRO|212897"
+    "PREMEXPLN|212914"
   ],
   "pending_after_batch": 29707,
   "state": "COMPLETED_WITH_ERRORS"
