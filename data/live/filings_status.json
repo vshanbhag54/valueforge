@@ -1,22 +1,22 @@
 {
-  "run_at_utc": "2026-12-18T20:03:15.715343+00:00",
+  "run_at_utc": "2026-12-21T22:45:06.069361+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 1921,
-    "bse_integrated": 0,
-    "usable_xbrl": 708,
+    "nse": 740,
+    "bse_integrated": 1,
+    "usable_xbrl": 256,
     "new_queue_records": 5
   },
   "discovery_errors": {},
-  "queue_total": 31420,
-  "pending_before_batch": 31420,
+  "queue_total": 31425,
+  "pending_before_batch": 31425,
   "batch_selected": 500,
   "downloaded": 500,
-  "parsed": 498,
-  "parse_failed": 2,
+  "parsed": 499,
+  "parse_failed": 1,
   "fetch_failed": 0,
   "fetch_stats": {
     "total": 500,
@@ -27,6 +27,11 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "RAJESHEXPO|219802",
+    "ATLANTAA|219742",
+    "NAGAFERT|219671",
+    "EASEMYTRIP|219644",
+    "SAATVIKGL|219636",
     "VIVIANA|219596",
     "AHLUCONT|219411",
     "AHLUCONT|219320",
@@ -521,12 +526,7 @@
     "TECHNOE|212972",
     "EMAMIREAL|212964",
     "GOLDTECH|212959",
-    "GAYAHWS|212958",
-    "MBLINFRA|212955",
-    "RANEHOLDIN|212954",
-    "CAPLIPOINT|212945",
-    "JMA|212937",
-    "VISACHROME|212919"
+    "GAYAHWS|212958"
   ],
   "pending_after_batch": 29710,
   "state": "COMPLETED_WITH_ERRORS"
