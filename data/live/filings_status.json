@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-21T22:45:06.069361+00:00",
+  "run_at_utc": "2026-12-22T21:02:05.439592+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 740,
-    "bse_integrated": 1,
-    "usable_xbrl": 256,
-    "new_queue_records": 5
+    "nse": 240,
+    "bse_integrated": 0,
+    "usable_xbrl": 88,
+    "new_queue_records": 1
   },
   "discovery_errors": {},
-  "queue_total": 31425,
-  "pending_before_batch": 31425,
+  "queue_total": 31426,
+  "pending_before_batch": 31426,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 499,
@@ -27,6 +27,7 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "ORKLAINDIA|220097",
     "RAJESHEXPO|219802",
     "ATLANTAA|219742",
     "NAGAFERT|219671",
@@ -525,8 +526,7 @@
     "APCL|212981",
     "TECHNOE|212972",
     "EMAMIREAL|212964",
-    "GOLDTECH|212959",
-    "GAYAHWS|212958"
+    "GOLDTECH|212959"
   ],
   "pending_after_batch": 29710,
   "state": "COMPLETED_WITH_ERRORS"
