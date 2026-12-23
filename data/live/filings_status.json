@@ -1,22 +1,22 @@
 {
-  "run_at_utc": "2026-12-22T21:02:05.439592+00:00",
+  "run_at_utc": "2026-12-23T20:54:21.913456+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 240,
+    "nse": 1695,
     "bse_integrated": 0,
-    "usable_xbrl": 88,
-    "new_queue_records": 1
+    "usable_xbrl": 613,
+    "new_queue_records": 4
   },
   "discovery_errors": {},
-  "queue_total": 31426,
-  "pending_before_batch": 31426,
+  "queue_total": 31430,
+  "pending_before_batch": 31430,
   "batch_selected": 500,
   "downloaded": 500,
-  "parsed": 499,
-  "parse_failed": 1,
+  "parsed": 498,
+  "parse_failed": 2,
   "fetch_failed": 0,
   "fetch_stats": {
     "total": 500,
@@ -27,6 +27,10 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "INTEGRIS|220606",
+    "SWARA|220557",
+    "XTRANET|220355",
+    "MIRZAINT|220323",
     "ORKLAINDIA|220097",
     "RAJESHEXPO|219802",
     "ATLANTAA|219742",
@@ -522,11 +526,7 @@
     "NAVA|212990",
     "LOYALTEX|212986",
     "ALICON|212984",
-    "LOYALTEX|212983",
-    "APCL|212981",
-    "TECHNOE|212972",
-    "EMAMIREAL|212964",
-    "GOLDTECH|212959"
+    "LOYALTEX|212983"
   ],
   "pending_after_batch": 29710,
   "state": "COMPLETED_WITH_ERRORS"
