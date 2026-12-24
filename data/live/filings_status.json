@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-23T20:54:21.913456+00:00",
+  "run_at_utc": "2026-12-24T20:52:06.467947+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 1695,
+    "nse": 1280,
     "bse_integrated": 0,
-    "usable_xbrl": 613,
-    "new_queue_records": 4
+    "usable_xbrl": 479,
+    "new_queue_records": 7
   },
   "discovery_errors": {},
-  "queue_total": 31430,
-  "pending_before_batch": 31430,
+  "queue_total": 31437,
+  "pending_before_batch": 31437,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 498,
@@ -27,6 +27,12 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "MATANGI|221036",
+    "SUPREMEINF|220794",
+    "SUPREMEINF|220793",
+    "SUPREMEINF|220791",
+    "TI|220683",
+    "GFLLIMITED|220627",
     "INTEGRIS|220606",
     "SWARA|220557",
     "XTRANET|220355",
@@ -520,14 +526,8 @@
     "IFCI|213027",
     "KCPSUGIND|213022",
     "MALLCOM|213020",
-    "DECCANCE|213014",
-    "MSTCLTD|213006",
-    "NRL|212997",
-    "NAVA|212990",
-    "LOYALTEX|212986",
-    "ALICON|212984",
-    "LOYALTEX|212983"
+    "DECCANCE|213014"
   ],
-  "pending_after_batch": 29710,
+  "pending_after_batch": 29711,
   "state": "COMPLETED_WITH_ERRORS"
 }
