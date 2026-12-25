@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-24T20:52:06.467947+00:00",
+  "run_at_utc": "2026-12-25T20:52:31.571656+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 1280,
+    "nse": 1697,
     "bse_integrated": 0,
-    "usable_xbrl": 479,
-    "new_queue_records": 7
+    "usable_xbrl": 621,
+    "new_queue_records": 4
   },
   "discovery_errors": {},
-  "queue_total": 31437,
-  "pending_before_batch": 31437,
+  "queue_total": 31441,
+  "pending_before_batch": 31441,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 498,
@@ -27,6 +27,8 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "MEHTAHITEC|221284",
+    "BFUTILITIE|221250",
     "MATANGI|221036",
     "SUPREMEINF|220794",
     "SUPREMEINF|220793",
@@ -524,10 +526,8 @@
     "RKSWAMY|213034",
     "MBECL|213031",
     "IFCI|213027",
-    "KCPSUGIND|213022",
-    "MALLCOM|213020",
-    "DECCANCE|213014"
+    "KCPSUGIND|213022"
   ],
-  "pending_after_batch": 29711,
+  "pending_after_batch": 29713,
   "state": "COMPLETED_WITH_ERRORS"
 }
