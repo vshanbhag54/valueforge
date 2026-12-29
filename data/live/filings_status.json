@@ -1,22 +1,22 @@
 {
-  "run_at_utc": "2026-12-25T20:52:31.571656+00:00",
+  "run_at_utc": "2026-12-29T00:18:30.399130+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 1697,
+    "nse": 742,
     "bse_integrated": 0,
-    "usable_xbrl": 621,
-    "new_queue_records": 4
+    "usable_xbrl": 257,
+    "new_queue_records": 2
   },
   "discovery_errors": {},
-  "queue_total": 31441,
-  "pending_before_batch": 31441,
+  "queue_total": 31443,
+  "pending_before_batch": 31443,
   "batch_selected": 500,
   "downloaded": 500,
-  "parsed": 498,
-  "parse_failed": 2,
+  "parsed": 499,
+  "parse_failed": 1,
   "fetch_failed": 0,
   "fetch_stats": {
     "total": 500,
@@ -27,6 +27,7 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "DJML|221447",
     "MEHTAHITEC|221284",
     "BFUTILITIE|221250",
     "MATANGI|221036",
@@ -525,9 +526,8 @@
     "DSKULKARNI|213037",
     "RKSWAMY|213034",
     "MBECL|213031",
-    "IFCI|213027",
-    "KCPSUGIND|213022"
+    "IFCI|213027"
   ],
-  "pending_after_batch": 29713,
+  "pending_after_batch": 29714,
   "state": "COMPLETED_WITH_ERRORS"
 }
