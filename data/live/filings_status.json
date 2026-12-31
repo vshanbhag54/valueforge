@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-31T00:04:26.900749+00:00",
+  "run_at_utc": "2026-12-31T21:32:15.015084+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 403,
+    "nse": 300,
     "bse_integrated": 0,
-    "usable_xbrl": 119,
+    "usable_xbrl": 110,
     "new_queue_records": 2
   },
   "discovery_errors": {},
-  "queue_total": 31445,
-  "pending_before_batch": 31445,
+  "queue_total": 31447,
+  "pending_before_batch": 31447,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 498,
@@ -27,6 +27,7 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "TMCINDIA|223572",
     "UJINPHARMA|223274",
     "MONOMARK|223023",
     "DJML|221447",
@@ -525,9 +526,8 @@
     "GLOBAL|213047",
     "PRIMESECU|213043",
     "TURTLEMINT|213040",
-    "DSKULKARNI|213037",
-    "RKSWAMY|213034"
+    "DSKULKARNI|213037"
   ],
-  "pending_after_batch": 29714,
+  "pending_after_batch": 29715,
   "state": "COMPLETED_WITH_ERRORS"
 }
