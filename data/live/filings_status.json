@@ -1,18 +1,18 @@
 {
-  "run_at_utc": "2026-12-29T21:55:56.591740+00:00",
+  "run_at_utc": "2026-12-31T00:04:26.900749+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 745,
+    "nse": 403,
     "bse_integrated": 0,
-    "usable_xbrl": 257,
-    "new_queue_records": 0
+    "usable_xbrl": 119,
+    "new_queue_records": 2
   },
   "discovery_errors": {},
-  "queue_total": 31443,
-  "pending_before_batch": 31443,
+  "queue_total": 31445,
+  "pending_before_batch": 31445,
   "batch_selected": 500,
   "downloaded": 500,
   "parsed": 498,
@@ -27,6 +27,8 @@
     "failed": 0
   },
   "processed_filing_keys": [
+    "UJINPHARMA|223274",
+    "MONOMARK|223023",
     "DJML|221447",
     "MEHTAHITEC|221284",
     "BFUTILITIE|221250",
@@ -524,9 +526,7 @@
     "PRIMESECU|213043",
     "TURTLEMINT|213040",
     "DSKULKARNI|213037",
-    "RKSWAMY|213034",
-    "MBECL|213031",
-    "IFCI|213027"
+    "RKSWAMY|213034"
   ],
   "pending_after_batch": 29714,
   "state": "COMPLETED_WITH_ERRORS"
