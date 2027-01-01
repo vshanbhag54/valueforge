@@ -1,16 +1,18 @@
 {
-  "run_at_utc": "2026-12-31T21:32:15.015084+00:00",
+  "run_at_utc": "2027-01-01T21:50:07.692464+00:00",
   "lookback_days": 45,
   "effective_lookback_days": 45,
   "initial_backfill": false,
   "batch_limit": 500,
   "discovery": {
-    "nse": 300,
+    "nse": 0,
     "bse_integrated": 0,
-    "usable_xbrl": 110,
-    "new_queue_records": 2
+    "usable_xbrl": 0,
+    "new_queue_records": 0
   },
-  "discovery_errors": {},
+  "discovery_errors": {
+    "nse": "DiscoveryError: discovery response is not JSON: Expecting value: line 1 column 1 (char 0)"
+  },
   "queue_total": 31447,
   "pending_before_batch": 31447,
   "batch_selected": 500,
